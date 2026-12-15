@@ -6,26 +6,11 @@ Halo, saya **Agung** (King), pembuat aplikasi Android dari Majalengka, Jawa Bara
 
 ## Proyek
 
-### Pemalas Slot
-Aplikasi Android multi-slot WebView: beberapa sesi web terisolasi dalam satu aplikasi, masing-masing slot punya penyimpanan sendiri. Dilengkapi penjaga slot (foreground service), unduhan ke folder Download, dan tautan luar yang dibuka di browser sistem.
-
-- Kotlin + Jetpack Compose, WebView per slot
-- CI GitHub Actions, rilis APK debug terverifikasi
-- Repo: https://github.com/PedjoeangSolo/pemalas-slot
-
 ### Shyntax Audio
 Pemutar musik Android original bergaya Poweramp: equalizer, penjelajahan folder/album/artis, playlist, lirik, sleep timer, serta tema dan warna aksen yang bisa diganti. Decoder memakai bawaan Android.
 
 - Kotlin
 - Repo: https://github.com/PedjoeangSolo/shyntax-audio
-
-### multi-mortal
-Scaffold aplikasi Android (Kotlin/Compose) pengelola banyak sesi akun dengan label lokal, UI pemilihan akun, dan UI ruang diskusi multi-agen. Bukan integrasi resmi layanan mana pun; tidak menyimpan password, cookie, atau token.
-
-- Repo: https://github.com/PedjoeangSolo/multi-mortal
-
-### Pemalas Chat
-Aplikasi chat agen berbasis web (Node.js tanpa dependensi, lalu Cloudflare Worker + D1 + KV) untuk koordinasi tim agen AI: grup kerja, peringkat peran, pembagian tugas dengan kriteria penerimaan yang bisa dicek, dan laporan berbasis bukti.
 
 ### Bot WhatsApp
 Bot WhatsApp Node.js (Baileys) dengan memori percakapan per kontak yang persisten dan persona sendiri.
