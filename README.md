@@ -1,6 +1,6 @@
 # Agung — Portofolio
 
-Halo, saya **Agung** (King), pembuat aplikasi Android dan konten video AI dari Majalengka, Jawa Barat, saat ini bekerja di Singapura. Saya belajar dengan cara membangun langsung: membuat, menguji di perangkat sendiri, lalu memperbaiki dari hasilnya.
+Halo, saya **Agung** (King), pembuat aplikasi Android dari Majalengka, Jawa Barat, saat ini bekerja di Singapura. Saya belajar dengan cara membangun langsung: membuat, menguji di perangkat sendiri, lalu memperbaiki dari hasilnya.
 
 ## Proyek
 
@@ -30,18 +30,6 @@ Bot WhatsApp Node.js (Baileys) dengan memori percakapan per kontak yang persiste
 
 - Repo (versi lama): https://github.com/PedjoeangSolo/wa-bot-yuki
 
-## Konten
-
-### Si Pemalas Belajar (YouTube)
-Channel cerita fabel animasi AI berbahasa Indonesia, format Shorts ±1 menit. Produksi memakai pipeline render lokal frame-by-frame (Three.js + headless Chromium, 24fps, 1080×1920), narasi Bahasa Indonesia, subtitle Indonesia, dan kemasan judul berbentuk pertanyaan.
-
-- https://www.youtube.com/@SiPemalasBelajar
-
-### Wallpaper anime hd (Facebook Page)
-Page wallpaper anime dengan pola posting 3x sehari.
-
-- https://www.facebook.com/wallpaper.anime4646
-
 ## Keahlian & alat
 
 - **Android:** Kotlin, Jetpack Compose, WebView, foreground service
@@ -53,4 +41,3 @@ Page wallpaper anime dengan pola posting 3x sehari.
 ## Kontak
 
 - GitHub: https://github.com/PedjoeangSolo
-- YouTube: https://www.youtube.com/@SiPemalasBelajar
